@@ -19,7 +19,7 @@ export default function ContactPage() {
               Contact
             </p>
             <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-              Let&rsquo;s talk about what you are building.
+              Let&rsquo;s talk about what you are building generational.
             </h1>
             <p className="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
               Share a bit of context and we will get back to you. The more
